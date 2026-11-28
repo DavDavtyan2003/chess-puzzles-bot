@@ -4018,16 +4018,14 @@
       1434,
       893
     ],
-    "position": 144,
+    "position": 145,
     "last_puzzle": {
-      "fen": "Q7/8/6p1/5pP1/7r/5Pk1/8/4K3 w - - 0 50",
-      "first_move": "a8a2",
+      "fen": "2q5/2p1b3/3p2rk/P1pPp3/1PP2p2/7p/3BQ1PN/5RK1 w - - 0 40",
+      "first_move": "b4b5",
       "solution_moves": [
-        "h4h1",
-        "e1d2",
-        "h1h2",
-        "d2c3",
-        "h2a2"
+        "g6g2",
+        "e2g2",
+        "h3g2"
       ]
     }
   },
@@ -6034,16 +6032,12 @@
       812,
       827
     ],
-    "position": 144,
+    "position": 145,
     "last_puzzle": {
-      "fen": "8/8/3B4/5PK1/8/7p/5nk1/8 w - - 1 70",
-      "first_move": "f5f6",
+      "fen": "6k1/5p1p/5R2/1Bp5/2P5/1Q4P1/r1K4P/q7 w - - 1 46",
+      "first_move": "c2d3",
       "solution_moves": [
-        "f2e4",
-        "g5f4",
-        "e4d6",
-        "f4e5",
-        "d6f7"
+        "a1d4"
       ]
     }
   },
@@ -8050,14 +8044,14 @@
       483,
       1484
     ],
-    "position": 144,
+    "position": 145,
     "last_puzzle": {
-      "fen": "2k3r1/1p3p2/2p1p3/3p3p/7P/P2nRp2/P3N2r/R6K w - - 4 26",
-      "first_move": "h1h2",
+      "fen": "r1b1k2r/p5pp/2N1p3/qp4N1/3p4/2nP1Q2/2P2PPP/R2K1B1R w kq - 0 19",
+      "first_move": "d1d2",
       "solution_moves": [
-        "g8g2",
-        "h2h3",
-        "d3f2"
+        "c3e4",
+        "d2c1",
+        "a5a1"
       ]
     }
   },
@@ -10064,16 +10058,20 @@
       1756,
       449
     ],
-    "position": 144,
+    "position": 145,
     "last_puzzle": {
-      "fen": "6k1/5pp1/1PN3p1/6b1/8/2r1PK1P/8/1R6 b - - 0 39",
-      "first_move": "g5e3",
+      "fen": "3r4/1b2kpq1/3p1p1p/Q3pP2/p1r1P1P1/P3B2P/1P5K/3R2R1 b - - 1 33",
+      "first_move": "c4e4",
       "solution_moves": [
-        "c6e7",
-        "g8h7",
-        "e7d5",
-        "e3b6",
-        "d5c3"
+        "d1d6",
+        "d8d6",
+        "a5c7",
+        "d6d7",
+        "e3c5",
+        "e7e8",
+        "c7b8",
+        "d7d8",
+        "b8b7"
       ]
     }
   }
