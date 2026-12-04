@@ -4018,12 +4018,14 @@
       1434,
       893
     ],
-    "position": 149,
+    "position": 150,
     "last_puzzle": {
-      "fen": "rnbq1b1r/pppk2pp/8/3BQ3/3Pn3/8/PPP2PPP/RNB1K2R b KQ - 0 9",
-      "first_move": "e4d6",
+      "fen": "r1bq1rk1/p5N1/2p4p/n5bQ/3P1p2/2P5/P1B2PPP/RN3RK1 b - - 0 20",
+      "first_move": "g8g7",
       "solution_moves": [
-        "e5e6"
+        "h5g6",
+        "g7h8",
+        "g6h7"
       ]
     }
   },
@@ -6030,14 +6032,14 @@
       812,
       827
     ],
-    "position": 149,
+    "position": 150,
     "last_puzzle": {
-      "fen": "r3r1k1/1p1n1ppp/p4q2/3P1b2/4B3/3Q4/PPPN1PPP/R3K2R w KQ - 5 16",
-      "first_move": "e1g1",
+      "fen": "3q1rk1/1bp3b1/1p1p3p/r1nP1Bp1/P1P2p2/1RN2N1P/5PPB/3Q1RK1 b - - 0 21",
+      "first_move": "c5b3",
       "solution_moves": [
-        "d7c5",
-        "e4f5",
-        "c5d3"
+        "f5e6",
+        "g8h8",
+        "d1b3"
       ]
     }
   },
@@ -8044,20 +8046,16 @@
       483,
       1484
     ],
-    "position": 149,
+    "position": 150,
     "last_puzzle": {
-      "fen": "5k2/pp4pp/2n5/8/1P2P3/8/P3QPRP/q2rNK2 w - - 6 30",
-      "first_move": "g2g5",
+      "fen": "8/6k1/5rbp/3pQ1p1/1P1P2q1/P7/3N1R2/6K1 w - - 7 56",
+      "first_move": "g1f1",
       "solution_moves": [
-        "c6d4",
-        "e2e3",
-        "d1e1",
-        "e3e1",
-        "a1e1",
+        "g6d3",
         "f1e1",
-        "d4f3",
-        "e1e2",
-        "f3g5"
+        "g4g1",
+        "f2f1",
+        "d3f1"
       ]
     }
   },
@@ -10064,18 +10062,20 @@
       1756,
       449
     ],
-    "position": 149,
+    "position": 150,
     "last_puzzle": {
-      "fen": "8/p2b4/1p1P4/4kNp1/1P4P1/P1K5/8/8 w - - 3 53",
-      "first_move": "c3d3",
+      "fen": "r4rk1/ppq3pp/8/3P1p2/4p2n/5B1b/PPPB1P1N/R2QR1K1 w - - 0 19",
+      "first_move": "f3h1",
       "solution_moves": [
-        "d7f5",
-        "g4f5",
-        "e5d6",
-        "d3e4",
-        "b6b5",
-        "a3a4",
-        "b5a4"
+        "f8f6",
+        "d2g5",
+        "f6g6",
+        "d1h5",
+        "h7h6",
+        "h5h4",
+        "g6g5",
+        "h4g5",
+        "h6g5"
       ]
     }
   }
