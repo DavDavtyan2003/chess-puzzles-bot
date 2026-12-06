@@ -4018,14 +4018,14 @@
       1434,
       893
     ],
-    "position": 150,
+    "position": 151,
     "last_puzzle": {
-      "fen": "r1bq1rk1/p5N1/2p4p/n5bQ/3P1p2/2P5/P1B2PPP/RN3RK1 b - - 0 20",
-      "first_move": "g8g7",
+      "fen": "4k3/p2q1ppp/1p2p3/2rpPb2/1Q6/4P3/PP2BPPP/5RK1 b - - 1 19",
+      "first_move": "c5c2",
       "solution_moves": [
-        "h5g6",
-        "g7h8",
-        "g6h7"
+        "e2b5",
+        "d7b5",
+        "b4b5"
       ]
     }
   },
@@ -6032,14 +6032,14 @@
       812,
       827
     ],
-    "position": 150,
+    "position": 151,
     "last_puzzle": {
-      "fen": "3q1rk1/1bp3b1/1p1p3p/r1nP1Bp1/P1P2p2/1RN2N1P/5PPB/3Q1RK1 b - - 0 21",
-      "first_move": "c5b3",
+      "fen": "2k4r/ppp5/4p3/4RPq1/3P3p/2P3rP/PP2Q2K/R7 w - - 2 25",
+      "first_move": "e5e6",
       "solution_moves": [
-        "f5e6",
-        "g8h8",
-        "d1b3"
+        "g3h3",
+        "h2h3",
+        "g5g3"
       ]
     }
   },
@@ -8046,16 +8046,14 @@
       483,
       1484
     ],
-    "position": 150,
+    "position": 151,
     "last_puzzle": {
-      "fen": "8/6k1/5rbp/3pQ1p1/1P1P2q1/P7/3N1R2/6K1 w - - 7 56",
-      "first_move": "g1f1",
+      "fen": "6k1/1b3pb1/2p2B1p/1p4p1/p3P3/P1P1NQ2/B4PPP/q5K1 w - - 1 25",
+      "first_move": "f3d1",
       "solution_moves": [
-        "g6d3",
-        "f1e1",
-        "g4g1",
-        "f2f1",
-        "d3f1"
+        "a1d1",
+        "e3d1",
+        "g7f6"
       ]
     }
   },
@@ -10062,20 +10060,16 @@
       1756,
       449
     ],
-    "position": 150,
+    "position": 151,
     "last_puzzle": {
-      "fen": "r4rk1/ppq3pp/8/3P1p2/4p2n/5B1b/PPPB1P1N/R2QR1K1 w - - 0 19",
-      "first_move": "f3h1",
+      "fen": "Q7/2k2pp1/1rp1p2b/p2pP3/3P1q2/5B1P/6P1/3R3K b - - 6 30",
+      "first_move": "b6b5",
       "solution_moves": [
-        "f8f6",
-        "d2g5",
-        "f6g6",
-        "d1h5",
-        "h7h6",
-        "h5h4",
-        "g6g5",
-        "h4g5",
-        "h6g5"
+        "f3e2",
+        "b5b3",
+        "d1f1",
+        "f4f1",
+        "e2f1"
       ]
     }
   }
