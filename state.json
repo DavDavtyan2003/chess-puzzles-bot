@@ -4018,14 +4018,14 @@
       1434,
       893
     ],
-    "position": 154,
+    "position": 155,
     "last_puzzle": {
-      "fen": "8/6p1/8/5P2/2P1P3/1r1P2P1/kpK5/1R6 w - - 1 45",
-      "first_move": "g3g4",
+      "fen": "q4rk1/2R2Np1/1p2p2p/p2pP3/Pn3P2/2Q1P3/1P4PP/6K1 b - - 0 25",
+      "first_move": "f8f7",
       "solution_moves": [
-        "b3c3",
-        "c2c3",
-        "a2b1"
+        "c7c8",
+        "f7f8",
+        "c8a8"
       ]
     }
   },
@@ -6032,16 +6032,16 @@
       812,
       827
     ],
-    "position": 154,
+    "position": 155,
     "last_puzzle": {
-      "fen": "8/7k/1p5p/2pP1r1P/P1Pnp1K1/2R2p2/P4P2/2N5 w - - 1 41",
-      "first_move": "c1b3",
+      "fen": "5r1k/p4rpp/1p6/3Q4/3BR3/2P4P/P4PPK/2q5 b - - 3 29",
+      "first_move": "c1h6",
       "solution_moves": [
-        "f5g5",
-        "g4f4",
-        "d4e2",
-        "f4e4",
-        "e2c3"
+        "d5f7",
+        "h6d6",
+        "d4e5",
+        "f8f7",
+        "e5d6"
       ]
     }
   },
@@ -8048,16 +8048,14 @@
       483,
       1484
     ],
-    "position": 154,
+    "position": 155,
     "last_puzzle": {
-      "fen": "2r1kbr1/p3n2p/2pq1Bp1/1pNp4/1Q6/8/PPP2PPP/R3R1K1 w - - 2 22",
-      "first_move": "e1e7",
+      "fen": "4rrk1/6pp/R7/4nq2/1P3p2/P4QP1/4PPNP/5RK1 w - - 1 31",
+      "first_move": "f3f4",
       "solution_moves": [
-        "f8e7",
-        "f6e7",
-        "e8e7",
-        "a1e1",
-        "e7f7"
+        "f5c8",
+        "b4b5",
+        "f8f4"
       ]
     }
   },
@@ -10064,16 +10062,16 @@
       1756,
       449
     ],
-    "position": 154,
+    "position": 155,
     "last_puzzle": {
-      "fen": "1Q5r/p2kbppp/3p4/4P3/4P3/3PqNR1/PPr4P/R4K2 w - - 5 22",
-      "first_move": "e5e6",
+      "fen": "r1r5/4k1p1/4pp1p/1q1p4/1p4P1/1P2P3/1K1Q1PP1/2RR4 b - - 0 26",
+      "first_move": "a8a3",
       "solution_moves": [
-        "d7c6",
-        "f3e5",
-        "d6e5",
-        "g3e3",
-        "h8b8"
+        "c1c8",
+        "b5a5",
+        "d2d4",
+        "a3a2",
+        "b2b1"
       ]
     }
   }
