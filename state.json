@@ -4018,14 +4018,14 @@
       1434,
       893
     ],
-    "position": 159,
+    "position": 160,
     "last_puzzle": {
-      "fen": "4N1k1/1p3pbp/1P4p1/5nN1/5Q2/7P/5PPK/4r3 w - - 1 36",
-      "first_move": "f4b8",
+      "fen": "8/8/7r/2p5/1p6/k3K3/P7/4Q3 w - - 0 70",
+      "first_move": "e3e4",
       "solution_moves": [
-        "g7e5",
-        "b8e5",
-        "e1e5"
+        "h6e6",
+        "e4d5",
+        "e6e1"
       ]
     }
   },
@@ -6032,16 +6032,14 @@
       812,
       827
     ],
-    "position": 159,
+    "position": 160,
     "last_puzzle": {
-      "fen": "4r2r/1bpk2p1/p2b3p/2PP4/1p2N3/1P2R3/1P3PPP/R5K1 b - - 0 24",
-      "first_move": "e8e4",
+      "fen": "4R3/pp3kpp/1nnq4/2p5/2P1N2P/2B3Pb/PP3Pp1/4R1K1 b - - 3 23",
+      "first_move": "d6d3",
       "solution_moves": [
-        "c5c6",
-        "b7c6",
-        "d5c6",
-        "d7c6",
-        "e3e4"
+        "e4g5",
+        "f7g6",
+        "g5h3"
       ]
     }
   },
@@ -8048,16 +8046,16 @@
       483,
       1484
     ],
-    "position": 159,
+    "position": 160,
     "last_puzzle": {
-      "fen": "2rqk2r/pQp1Np1p/4b3/8/2R5/8/PPP3PP/4R2K b k - 0 19",
-      "first_move": "d8e7",
+      "fen": "6k1/pp3p1p/n7/2P5/1P2r2B/P2R1p1P/1r1p1PP1/3R1K2 w - - 0 33",
+      "first_move": "h4f6",
       "solution_moves": [
-        "e1e6",
-        "e7e6",
-        "c4e4",
-        "e8g8",
-        "e4e6"
+        "e4e1",
+        "d1e1",
+        "f3g2",
+        "f1g2",
+        "d2e1n"
       ]
     }
   },
@@ -10064,18 +10062,18 @@
       1756,
       449
     ],
-    "position": 159,
+    "position": 160,
     "last_puzzle": {
-      "fen": "r1b2rk1/pp2bppp/4pn2/3p4/3QPP2/P1N5/1PPKB1q1/5RR1 b - - 5 20",
-      "first_move": "f6e4",
+      "fen": "8/8/5R2/1p1pP3/1P1P4/1KP2pk1/8/5r2 w - - 2 65",
+      "first_move": "e5e6",
       "solution_moves": [
-        "c3e4",
-        "d5e4",
-        "g1g2",
-        "f8d8",
-        "g2g7",
-        "g8f8",
-        "d4d8"
+        "f3f2",
+        "b3c2",
+        "f1e1",
+        "c2d2",
+        "e1e6",
+        "f6e6",
+        "f2f1q"
       ]
     }
   }
