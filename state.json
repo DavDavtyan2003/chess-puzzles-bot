@@ -4018,12 +4018,12 @@
       1434,
       893
     ],
-    "position": 162,
+    "position": 163,
     "last_puzzle": {
-      "fen": "rn3rk1/ppp3pp/3qPp2/3p4/3P3b/2PB1K1P/P1P3P1/R1BQ3R w - - 1 13",
-      "first_move": "d1e2",
+      "fen": "3r4/1p1r2bk/p2B3p/P1PQpp1q/3p4/6RP/1PP2PPN/6K1 b - - 0 30",
+      "first_move": "g7f8",
       "solution_moves": [
-        "d6g3"
+        "d5g8"
       ]
     }
   },
@@ -6030,18 +6030,14 @@
       812,
       827
     ],
-    "position": 162,
+    "position": 163,
     "last_puzzle": {
-      "fen": "r5k1/5pp1/4p1p1/8/3P4/2Q3PP/q4P1K/BR6 w - - 9 42",
-      "first_move": "b1c1",
+      "fen": "2k1r3/ppp4R/3b4/4q1p1/8/3P4/PPP4P/5Q1K b - - 0 27",
+      "first_move": "e8h8",
       "solution_moves": [
-        "a2f2",
-        "h2h1",
-        "a8a2",
-        "a1b2",
-        "a2b2",
-        "c3b2",
-        "f2b2"
+        "f1h3",
+        "g5g4",
+        "h7h8"
       ]
     }
   },
@@ -8048,16 +8044,16 @@
       483,
       1484
     ],
-    "position": 162,
+    "position": 163,
     "last_puzzle": {
-      "fen": "2rk2r1/QR3p2/p1bpp3/8/8/2PP4/P1P2PPP/5RK1 w - - 7 22",
-      "first_move": "b7f7",
+      "fen": "3q2k1/p1r2ppp/Bp6/8/Q3p3/P1P2nPP/5PK1/3R4 b - - 1 31",
+      "first_move": "d8e7",
       "solution_moves": [
-        "g8g2",
-        "g1h1",
-        "g2f2",
-        "h1g1",
-        "f2g2"
+        "a4e4",
+        "f3h4",
+        "e4h4",
+        "e7h4",
+        "g3h4"
       ]
     }
   },
@@ -10064,20 +10060,16 @@
       1756,
       449
     ],
-    "position": 162,
+    "position": 163,
     "last_puzzle": {
-      "fen": "8/1p6/1k6/R3PK2/2P5/p7/8/r7 w - - 4 50",
-      "first_move": "a5a8",
+      "fen": "2r1k2r/4pp2/p5p1/8/1Nnbb3/6Pp/1P1BB2P/R1R2NK1 w k - 4 25",
+      "first_move": "d2e3",
       "solution_moves": [
-        "a3a2",
-        "f5e6",
-        "b6c5",
-        "a8a4",
-        "b7b6",
-        "e6e7",
-        "a1e1",
-        "a4a2",
-        "e1e5"
+        "c4e3",
+        "c1c8",
+        "e8d7",
+        "b4c6",
+        "e4c6"
       ]
     }
   }
